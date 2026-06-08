@@ -3,7 +3,7 @@ packages:
 
 catalog:
   vue: 3.5.35
-  "@slidev/cli": 52.16.0
+  "@slidev/cli": 52.15.2
   "@slidev/theme-default": 0.25.0
 
 shamefullyHoist: true
