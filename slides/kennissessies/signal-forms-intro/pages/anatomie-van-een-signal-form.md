@@ -1,7 +1,6 @@
 ---
 title: Anatomie van een signal form
 layout: two-cols
-routerMode: hash
 ---
 
 # Anatomie van een signal form
