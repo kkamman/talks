@@ -2,8 +2,8 @@ packages:
   - slides/**
 
 catalog:
-  vue: 3.5.35
-  "@slidev/cli": 52.15.2
+  vue: 3.5.39
+  "@slidev/cli": 52.17.0
   "@slidev/theme-default": 0.25.0
 
 shamefullyHoist: true
