@@ -9,14 +9,14 @@ layout: two-cols
 - **FormRoot**
   - Zet standaard browser validatie uit
   - Stopt standaard navigatie door de browser bij verzenden
-  - Roept de verzend logica aan van je signal form
+  - Roept de verzendlogica van je signal form aan
 
 </v-click>
 
 <v-click at=2>
 
 - **FormField**
-  - Verbind een veld uit je signal form met een UI element
+  - Verbind een veld uit je signal form met een UI-element
 
 </v-click>
 

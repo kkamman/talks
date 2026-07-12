@@ -8,14 +8,14 @@ Gecentraliseerde validatieregels
 
 - **Ingebouwde validatieregels**
   - `Required`, `min`, `max`, `minLength`, `maxLength`, `email` en `pattern`
-  - Message voor de gebruiker
+  - Bericht voor de gebruiker
   - Conditioneel op basis van andere velden
 
 <v-click at=1>
 
 - **Custom validatieregels**
-  - Custom validatie via de `validate` functie
-  - Herbruikbaar door de validatieregels te wrappen in een functie
+  - Custom validatie via de `validate`-functie
+  - Herbruikbaar door de validatieregels in een functie te wrappen
 
 </v-click>
 

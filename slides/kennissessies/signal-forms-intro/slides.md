@@ -47,7 +47,7 @@ hideInToc: true
 
 # Anatomie van een form
 
-Hoe bouw je het form op, en hoe koppel je het met de UI?
+Hoe bouw je het form op en koppel je het aan de UI?
 
 ---
 src: ./pages/anatomie-van-een-signal-form.md
@@ -117,8 +117,8 @@ Type-safe schema-based forms op basis van signals.
 - **Implementatie**
   - Datamodel definiëren
   - Schema definiëren met validatie- en beschikbaarheidsregels
-  - Koppelen aan UI
   - Actie definiëren voor verzenden
+  - Koppelen aan UI
 - **Migreren**
   - Top-down of bottom-up
 

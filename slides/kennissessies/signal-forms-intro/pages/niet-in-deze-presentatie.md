@@ -4,14 +4,14 @@ layout: default
 
 # Niet in deze presentatie
 
-Maar wel heel interessant om te checken
+Maar wel heel interessant om te bekijken
 
 - **Schema metadata**  
-Validators zoals `required` en `max` gebruiken onderwater metadata.  
-Het is mogelijk zelf custom metadata toe te voegen aan velden en uit te lezen.
+Validators zoals `required` en `max` gebruiken onder water metadata.  
+Het is mogelijk om zelf custom metadata toe te voegen aan velden en die uit te lezen.
 
 - **Async validators**  
-Schrijf validators die bijvoorbeeld de backend raadplegen, denk aan dingen zoals het controleren of een username beschikbaar is.
+Schrijf validators die bijvoorbeeld de backend raadplegen, zoals het controleren of een gebruikersnaam beschikbaar is.
 
 - **Dynamische forms**  
 Bouw forms waarvan de structuur pas bekend is tijdens runtime.

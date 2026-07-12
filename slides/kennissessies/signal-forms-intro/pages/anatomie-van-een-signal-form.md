@@ -14,14 +14,14 @@ Het achterliggende datamodel van je form, de source of truth
 <v-click at=2>
 
 - **Form**  
-Een laag rond je model die formulier functionaliteit toevoegt
+Een laag rond je model die formulierfunctionaliteit toevoegt
 
 </v-click>
 
 <v-click at=3>
 
 - **Schema**  
-Het gedrag van je form, bevat regels voor validatie, beschikbaarheid en metadata
+Het gedrag van je form; bevat regels voor validatie, beschikbaarheid en metadata
 
 </v-click>
 

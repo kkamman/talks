@@ -4,33 +4,49 @@ layout: two-cols
 
 # Schema definiëren
 
-Form logica delen
+Formlogica delen
 
-- Inline, of herbruikbaar via de `schema` functie
+- Inline of herbruikbaar via de `schema`-functie
 
-- Toepasbaar op subsecties van een form via de `apply` functie, conditioneel via `applyWhen`
+<v-click at=1>
+
+- Toepasbaar op subsecties van een form via de `apply`-functie, conditioneel via `applyWhen`
+
+</v-click>
+
+<v-click at=2>
 
 - Toepasbaar op arrays van velden via `applyEach`
+
+</v-click>
 
 ::right::
 
 ```angular-ts
-// Inline definitie
+// Inline
 const form = form(model, (schemaPath) => {
     // Specifieke regels voor één form
 });
 ```
 
-```angular-ts
-// Herbruikbare definitie
+````md magic-move
+```angular-ts 
+// Herbruikbaar schema
 const identitySchema = schema<Identity>((schemaPath) => {
-    // Regels herbruikbaar voor meerdere forms
+    // Herbruikbare regels
 });
 
-// Toepassen op volledige form
+// Schema toepassen
 const formA = form(model, identitySchema);
+```
 
-// Conditioneel toepassen op subsectie van form
+```angular-ts {1-13}
+// Herbruikbaar schema
+const identitySchema = schema<Identity>((schemaPath) => {
+    // Herbruikbare regels
+});
+
+// Schema conditioneel toepassen op een subsectie
 const formB = form(model, (schemaPath) => {
     applyWhen(
         schemaPath.identity, 
@@ -39,12 +55,34 @@ const formB = form(model, (schemaPath) => {
     );
 });
 
-// Toepassen op een array
+// Schema toepassen
+const formA = form(model, identitySchema);
+```
+
+```angular-ts {1-9}
+// Herbruikbaar schema
+const identitySchema = schema<Identity>((schemaPath) => {
+    // Herbruikbare regels
+});
+
+// Schema toepassen op een array
 const formC = form(model, (schemaPath) => {
     applyEach(schemaPath.identities, identitySchema);
 });
-```
 
+// Schema conditioneel toepassen op een subsectie
+const formB = form(model, (schemaPath) => {
+    applyWhen(
+        schemaPath.identity, 
+        ({ valueOf }) => valueOf(schemaPath.country) === 'NL',
+        identitySchema
+    );
+});
+
+// Schema toepassen
+const formA = form(model, identitySchema);
+```
+````
 <style>
 .slidev-layout.two-columns {
   grid-template-columns: 40% 60%;
