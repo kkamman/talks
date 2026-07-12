@@ -1,31 +1,34 @@
 ---
-title: Anatomie van een signal form
 layout: two-cols
 ---
 
-# Anatomie van een signal form
+# Anatomie van een form
 
 <v-click at=1>
 
-- **Model** - het achterliggende datamodel van je form, de source of truth
+- **Model**  
+Het achterliggende datamodel van je form, de source of truth
 
 </v-click>
 
 <v-click at=2>
 
-- **Form** - een laag rond je model die formulier functionaliteit toevoegt
+- **Form**  
+Een laag rond je model die formulier functionaliteit toevoegt
 
 </v-click>
 
 <v-click at=3>
 
-- **Schema** - het gedrag van je form, bevat regels voor validatie, beschikbaarheid en metadata
+- **Schema**  
+Het gedrag van je form, bevat regels voor validatie, beschikbaarheid en metadata
 
 </v-click>
 
 <v-click at=4>
 
-- **Submit Options** - opties voor het versturen van het formulier
+- **Submit Options**  
+Opties voor het versturen van het formulier
 
 </v-click>
 
@@ -122,3 +125,10 @@ export class IdentityForm {
 }
 ```
 ````
+
+<style>
+.slidev-layout.two-columns {
+  grid-template-columns: 53% 47%;
+  gap: 1rem;
+}
+</style>
