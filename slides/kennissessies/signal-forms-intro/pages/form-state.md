@@ -19,6 +19,7 @@ layout: two-cols
 <v-click at=3>
 
 - Lees de status van het veld of het form uit via de getterfunctie
+  - Waarde
   - Validatie
   - Interactie
   - Beschikbaarheid
@@ -56,7 +57,7 @@ const field = form.name;
 const state = field();
 ```
 
-```angular-ts {7-10}
+```angular-ts {9}
 const model = signal({ name: "" });
 
 const form = form(model);
@@ -65,11 +66,10 @@ const field = form.name;
 
 const state = field();
 
-const isValid = state.valid();
-const isInvalid = state.invalid();
+const value = state.value();
 ```
 
-```angular-ts {7-13}
+```angular-ts {9-14}
 const model = signal({ name: "" });
 
 const form = form(model);
@@ -78,14 +78,35 @@ const field = form.name;
 
 const state = field();
 
+const value = state.value();
+
 const isValid = state.valid();
 const isInvalid = state.invalid();
+const errors = state.errors();
+const isPending = state.pending();
+```
+
+```angular-ts {9-17}
+const model = signal({ name: "" });
+
+const form = form(model);
+
+const field = form.name;
+
+const state = field();
+
+const value = state.value();
+
+const isValid = state.valid();
+const isInvalid = state.invalid();
+const errors = state.errors();
+const isPending = state.pending();
 
 const isTouched = state.touched();
 const isDirty = state.dirty();
 ```
 
-```angular-ts {7-17}
+```angular-ts {9-21}
 const model = signal({ name: "" });
 
 const form = form(model);
@@ -94,8 +115,12 @@ const field = form.name;
 
 const state = field();
 
+const value = state.value();
+
 const isValid = state.valid();
 const isInvalid = state.invalid();
+const errors = state.errors();
+const isPending = state.pending();
 
 const isTouched = state.touched();
 const isDirty = state.dirty();
