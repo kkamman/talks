@@ -27,15 +27,15 @@ Gecentraliseerde validatieregels
 
 ```angular-ts
 const identitySchema = schema<Identity>((schemaPath) => {
-    required(schemaPath.username, {
-        message: 'Username is required.',
-        when: ({ valueOf }) => { 
-            return valueOf(schemaPath.email) === '';
-        },
-    });
-    maxLength(schemaPath.username, 20, {
-        message: 'Username cannot exceed 20 characters.',
-    });
+  required(schemaPath.username, {
+    message: "Username is required.",
+    when: ({ valueOf }) => {
+      return valueOf(schemaPath.email) === "";
+    },
+  });
+  maxLength(schemaPath.username, 20, {
+    message: "Username cannot exceed 20 characters.",
+  });
 });
 ```
 
@@ -45,26 +45,33 @@ const identitySchema = schema<Identity>((schemaPath) => {
 
 ```angular-ts
 const emailWithDomain = (
-    schemaPath: SchemaPath<string>,
-    domain: string,
+  schemaPath: SchemaPath<string>,
+  domain: string,
 ) => {
-    email(schemaPath, { message: 'Email must be valid.' });
+  email(schemaPath, { message: "Email must be valid." });
 
-    validate(schemaPath, ({ value }) => {
-        if (!value().endsWith(domain)) {
-            return {
-                kind: 'invalidEmailDomain',
-                message: `Email must end with ${domain}.`,
-            };
-        }
-        return null;
-    });
+  validate(schemaPath, ({ value }) => {
+    if (!value().endsWith(domain)) {
+      return {
+        kind: "invalidEmailDomain",
+        message: `Email must end with ${domain}.`,
+      };
+    }
+    return null;
+  });
 };
 
 const identitySchema = schema<Identity>((schemaPath) => {
-    emailWithDomain(schemaPath.email, '@dataleaf.nl');
+  emailWithDomain(schemaPath.email, "@dataleaf.nl");
 });
 ```
+
 </template>
 
 </v-switch>
+
+<style>
+.slidev-layout.two-columns {
+  gap: 1rem;
+}
+</style>

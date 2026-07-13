@@ -10,15 +10,14 @@ date: 14/07/2026
 routerMode: hash
 hideInToc: true
 fonts:
-    sans: Poppins
-    mono: JetBrains Mono
+  sans: Poppins
+  mono: JetBrains Mono
 ---
 
 <div class="h-full flex flex-col justify-center">
   <h1>Aan de slag met Signal Forms</h1>
   <p>Praktische intro met voorbeelden</p>
 </div>
-
 
 ---
 title: Overzicht
@@ -42,7 +41,6 @@ title: Waarom signal forms?
 ---
 title: Anatomie van een form
 layout: section
-hideInToc: true
 ---
 
 # Anatomie van een form
@@ -52,17 +50,33 @@ Hoe bouw je het form op en koppel je het aan de UI?
 ---
 src: ./pages/anatomie-van-een-signal-form.md
 title: Anatomie van een signal form
+hideInToc: true
 ---
 
 ---
 src: ./pages/form-verbinden-met-template.md
 title: Form koppelen aan template
+hideInToc: true
+---
+
+---
+title: Form
+layout: section
+---
+
+# Form
+
+Bouw een form op basis van je datamodel.
+
+---
+src: ./pages/form-state.md
+title: Form status
+hideInToc: true
 ---
 
 ---
 title: Schema
 layout: section
-hideInToc: true
 ---
 
 # Schema
@@ -72,22 +86,30 @@ Voeg regels toe voor validatie, beschikbaarheid en metadata.
 ---
 src: ./pages/schema-define.md
 title: Schema definiëren
+hideInToc: true
 ---
 
 ---
 src: ./pages/schema-validatie.md
 title: Validatie
+hideInToc: true
+---
+
+---
+src: ./pages/error-samenvatting.md
+title: Voorbeeld - Samenvatting fouten tonen
+hideInToc: true
 ---
 
 ---
 src: ./pages/schema-beschikbaarheid.md
 title: Beschikbaarheid
+hideInToc: true
 ---
 
 ---
 title: Verzenden
 layout: section
-hideInToc: true
 ---
 
 # Verzenden
@@ -97,11 +119,40 @@ Opties voor het verzenden van een formulier.
 ---
 src: ./pages/verzenden.md
 title: Verzenden
+hideInToc: true
 ---
 
 ---
-src: ./pages/migreren-van-reactive-forms.md
+src: ./pages/verzenden-focus-eerste-fout.md
+title: Voorbeeld - Eerste veld met fout focussen
+hideInToc: true
+---
+
+---
+src: ./pages/verzenden-concept.md
+title: Voorbeeld - Conceptversie opslaan
+hideInToc: true
+---
+
+---
+src: ./pages/verzenden-knop-blokkeren.md
+title: Voorbeeld - Verzendknop blokkeren tijdens verzenden
+hideInToc: true
+---
+
+---
 title: Migreren
+layout: section
+---
+
+# Migreren
+
+Stapsgewijs over naar signal forms.
+
+---
+src: ./pages/migreren-van-reactive-forms.md
+title: Migreren van reactive forms
+hideInToc: true
 ---
 
 ---
@@ -113,7 +164,7 @@ hideInToc: true
 # Kort samengevat
 
 - **Wat en waarom?**  
-Type-safe schema-based forms op basis van signals.
+  Type-safe schema-based forms op basis van signals.
 - **Implementatie**
   - Datamodel definiëren
   - Schema definiëren met validatie- en beschikbaarheidsregels
@@ -126,7 +177,6 @@ Type-safe schema-based forms op basis van signals.
 src: ./pages/niet-in-deze-presentatie.md
 title: Niet in deze presentatie
 ---
-
 
 ---
 layout: image-left
