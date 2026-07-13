@@ -60,17 +60,17 @@ hideInToc: true
 ---
 
 ---
-title: Form
+title: FieldTree
 layout: section
 ---
 
-# Form
+# FieldTree
 
-Bouw een form op basis van je datamodel.
+Een boomstructuur van velden op basis van je datamodel.
 
 ---
 src: ./pages/form-state.md
-title: Form status
+title: FieldTree
 hideInToc: true
 ---
 

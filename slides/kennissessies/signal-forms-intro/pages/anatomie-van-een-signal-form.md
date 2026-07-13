@@ -7,28 +7,28 @@ layout: two-cols
 <v-click at=1>
 
 - **Model**  
-Het achterliggende datamodel van je form, de source of truth
+  Het achterliggende datamodel van je form, de source of truth
 
 </v-click>
 
 <v-click at=2>
 
-- **Form**  
-Een laag rond je model die formulierfunctionaliteit toevoegt
+- **Form** of **FieldTree**  
+  Een laag rond je model die formulierfunctionaliteit toevoegt
 
 </v-click>
 
 <v-click at=3>
 
 - **Schema**  
-Het gedrag van je form; bevat regels voor validatie, beschikbaarheid en metadata
+  Het gedrag van je form; bevat regels voor validatie, beschikbaarheid en metadata
 
 </v-click>
 
 <v-click at=4>
 
 - **Submit Options**  
-Opties voor het versturen van het formulier
+  Opties voor het versturen van het formulier
 
 </v-click>
 
